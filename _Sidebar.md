@@ -8,6 +8,7 @@
 
 ### Data feeds
 
+* [Overview](https://github.com/PureClarity/php-sdk/wiki/Data-Feeds)
 * Product
 * Category
 * Brand
