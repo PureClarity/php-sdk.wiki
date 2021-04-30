@@ -17,8 +17,7 @@
 
 ### Deltas
 
-* Product
-* User
+* [Overview](https://github.com/PureClarity/php-sdk/wiki/Deltas)
 
 ### Information
 
