@@ -1,4 +1,4 @@
-Data Feed classes reside in the PureClarity\Api\Feed\Type namespace and each feed type has it's own class
+Data Feed classes reside in the PureClarity\Api\Feed\Type namespace and each feed type has its own class
 
 * PureClarity\Api\Feed\Type\Brand
 * PureClarity\Api\Feed\Type\Category
@@ -6,7 +6,7 @@ Data Feed classes reside in the PureClarity\Api\Feed\Type namespace and each fee
 * PureClarity\Api\Feed\Type\Product
 * PureClarity\Api\Feed\Type\User
 
-Each feed class builds a json string of the data provided to it and sends it to PureClarity's feed endpoints in manageable chunks of data.
+Each feed class builds a JSON string of the data provided to it and sends it to PureClarity's feed endpoint in manageable chunks of data.
 
 ## Usage
 
@@ -24,7 +24,7 @@ $feed = new \PureClarity\Api\Feed\Type\Product($accessKey, $secretKey, $region);
 
 See [What account data should I use?](https://github.com/PureClarity/php-sdk/wiki/What-account-data-should-I-use%3F) for more information on what these parameters should be.
 
-Then once you've instanciated the class, there are 2 functions you need to call:
+Then once you've instantiated the class, there are 3 functions you need to call:
 
 | Function name | Purpose |
 | ----------- | ----------- |
@@ -50,5 +50,5 @@ $feed->end();
 
 ## Data format
 
-Each Data feed has fields that are required, see individual pages for more details
+Each feed type has fields that are required, see individual pages for more details
 
