@@ -6,6 +6,22 @@
 * PHP json extension
 * PHP curl extension
 
+## Installation
+
+### Manual download
+
+You can download the SDK from the [releases page](https://github.com/PureClarity/php-sdk/releases) on github.
+
+Then when you've extracted the files into your project, make sure you include the autoloader
+
+`require_once <path/to/pureclarity/php-sdk/> . 'src/autoload.php';`
+
+### Composer
+
+If your project supports composers, then you can install the PHP SDK using composer require:
+
+`composer require pureclarity/php-sdk`
+
 ## Overview
 
 The PureClarity PHP SDK allows you to integrate with PureClarity without having to write 
@@ -43,8 +59,8 @@ The following actions are covered by this SDK:
 * Supported Timezone list
 * Endpoint URL list
 
-## Usage
+## Support
 
-Please see individual pages for usage examples.
+Please contact support@pureclarity.com with any issues you have using the SDK.
 
 
