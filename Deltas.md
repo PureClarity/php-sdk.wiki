@@ -19,6 +19,8 @@ $feed = new \PureClarity\Api\Delta\Type\Product($accessKey, $secretKey, $region)
 | $secretKey | string | PureClarity Account secret key |
 | $region | integer | PureClarity Region |
 
+See [What account data should I use?](https://github.com/PureClarity/php-sdk/wiki/What-account-data-should-I-use%3F) for more information on what these parameters should be.
+
 Then once you've instantiated the class, there are 3 functions you can call:
 
 | Function name | Purpose |
