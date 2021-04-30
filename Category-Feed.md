@@ -28,11 +28,11 @@ The following array keys must be present when passed to the append function:
 
 | Key      | Description | Empty allowed |
 | ----------- | ----------- | ----------- |
-| Id | Product ID | No |
+| Id | Category ID | No |
 | DisplayName | Category Name/Title | No |
-| Link | URL of the product | No |
-| Image | URL of the product image | Yes |
-| ParentIds | Array of category ids the category is a child of | Yes |
-| Description | description of category | Yes |
+| Link | URL of the Category | No |
+| Image | URL of the Category image | Yes |
+| ParentIds | Array of Category ids the category is a child of | Yes |
+| Description | description of the Category | Yes |
 
 For specific formatting of the above fields, and further fields you can add, see the [category feed documentation](https://pureclarity.stoplight.io/docs/bespoke-docs/docs/6.%20Data%20Feeds/category.v1.json)
