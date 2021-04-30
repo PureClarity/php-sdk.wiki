@@ -50,16 +50,3 @@ $feed->end();
 
 Each Data feed has fields that are required, see individual pages for more details
 
-The following array keys must be present:
-
-| Key      | Description |
-| ----------- | ----------- |
-| Id | Product ID |
-| Title | Product Name/Title |
-| Categories | Array of category ids the product is in (can be empty, but key must be present) |
-| Link | URL of the product |
-| Image | URL of the product image (can be empty, but key must be present) |
-| Prices | array pf price data |
-
-For specific formatting of the above fields, and further field you can add, see the [product feed documentation](https://pureclarity.stoplight.io/docs/bespoke-docs/docs/6.%20Data%20Feeds/product.v1.json)
-
