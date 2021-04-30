@@ -33,15 +33,17 @@ Then once you've instanciated the class, there are 2 functions you need to call:
 **Example:**
 
 ```
+$feedData = <data pulled from your system>
+
 $feed = new \PureClarity\Api\Feed\Type\Product($accessKey, $secretKey, $region);
 
-$feed_class->start();
+$feed->start();
 
-foreach ( $data as $row ) {
-    $feed_class->append( $row );
+foreach ($feedData as $row) {
+    $feed->append($row);
 }
 
-$feed_class->end();
+$feed->end();
 ```
 
 ## Data format
