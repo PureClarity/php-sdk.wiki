@@ -54,8 +54,8 @@ Data feeds sync your store's data with PureClarity. These should be used for the
 Deltas are used to sync changes to your store's data for individual data entities. These should be used to sync real-time changes to data on an individual item basis (rather then re-sending a full feed every time one item changes)
 
 * [Overview](https://github.com/PureClarity/php-sdk/wiki/Deltas)
-* Product - send an update for an individual product within PureClarity
-* User - update an individual user (customer) withing
+* Product - update/delete for an individual product
+* User - update/delete an individual user (customer)
 
 ### Information
 
