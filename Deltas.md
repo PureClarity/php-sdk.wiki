@@ -31,7 +31,7 @@ Then once you've instantiated the class, there are 3 functions you can call:
 
 Takes one parameter, $data, which is an array of data for an individual entity, the format of the data must match the format of the corresponding feed.
 
-**addDelete **
+**addDelete**
 
 Takes one parameter, $delete, which is an id of an individual entity to be deleted, the id must match the id sent in the corresponding feed.
 
