@@ -9,11 +9,11 @@
 ### Data feeds
 
 * [Overview](https://github.com/PureClarity/php-sdk/wiki/Data-Feeds)
-* Product
-* Category
-* Brand
-* Order
-* User
+* [Product](https://github.com/PureClarity/php-sdk/wiki/Product-Feed)
+* [Category](https://github.com/PureClarity/php-sdk/wiki/Category-Feed)
+* [Brand](https://github.com/PureClarity/php-sdk/wiki/Brand-Feed)
+* [Order](https://github.com/PureClarity/php-sdk/wiki/Order-Feed)
+* [User](https://github.com/PureClarity/php-sdk/wiki/User-Feed)
 
 ### Deltas
 
